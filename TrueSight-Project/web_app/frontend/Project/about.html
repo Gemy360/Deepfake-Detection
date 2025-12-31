@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrueSight - Deepfake Detection Platform</title>
+    <link rel="stylesheet" href="css/about.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-content">
+                <!-- Logo -->
+                <div class="logo" onclick="navigateToPage('landing')">
+                    <div class="logo-icon">
+                        <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                    </div>
+                    <span class="logo-text">TRUE<span class="logo-highlight">SIGHT</span></span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="desktop-menu">
+                    <button class="nav-link" onclick="navigateToPage('landing')" data-page="landing">
+                        Home
+                        <span class="nav-indicator"></span>
+                    </button>
+                    <button class="nav-link" onclick="navigateToPage('details')" data-page="details">
+                        About us
+                        <span class="nav-indicator"></span>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <svg class="close-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="mobile-menu hidden">
+            <div class="mobile-menu-content">
+                <button class="mobile-nav-link" onclick="navigateToPage('landing')">Analysis Platform</button>
+                <button class="mobile-nav-link" onclick="navigateToPage('details')">Project Details</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Landing Page -->
+    <div id="landingPage" class="page">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-bg"></div>
+            <div class="hero-lines">
+                <div class="line line-1"></div>
+                <div class="line line-2"></div>
+                <div class="line line-3"></div>
+                <div class="line line-4"></div>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-blob blob-1"></div>
+                <div class="hero-blob blob-2"></div>
+
+
+
+                <h1 class="hero-title">
+                    <span class="title-main">TRUE</span>
+                    <span class="title-highlight">SIGHT</span>
+                </h1>
+
+                <div class="hero-badge">
+                    <span class="badge-text"> Advanced AI Deepfake Detection Platform</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Details Page -->
+        <div id="detailsPage" class="page">
+            <!-- About Section -->
+            <section class="about-section">
+                <div class="circuit-bg"></div>
+                <div class="section-container">
+                    <div class="about-grid">
+                        <!-- Text Content -->
+                        <div class="about-text">
+                            <div class="about-header">
+                                <h3 class="section-label">THE MISSION</h3>
+                                <h2 class="section-title-large">Restoring Trust in Digital Media</h2>
+                                <div class="title-underline"></div>
+                            </div>
+
+                            <div class="about-points">
+                                <div class="point-item">
+                                    <div class="point-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="point-content">
+                                        <h4 class="point-title">The Threat of Deepfakes</h4>
+                                        <p class="point-description">In a world dominated by artificial intelligence,
+                                            many images are generated and manipulated by AI, making it impossible for
+                                            the human eye to determine if it "Fake or Real".</p>
+                                    </div>
+                                </div>
+
+                                <div class="point-item">
+                                    <div class="point-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="11" cy="11" r="8"></circle>
+                                            <path d="m21 21-4.35-4.35"></path>
+                                        </svg>
+                                    </div>
+                                    <div class="point-content">
+                                        <h4 class="point-title">The TrueSight Solution</h4>
+                                        <p class="point-description">Therefore, we present TrueSight, an AI model
+                                            specifically developed to detect deepfakes that deceive the human eye by
+                                            using neural networks specifically designed for this purpose.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Video Placeholder -->
+                        <!-- Mission Image -->
+                        <div class="mission-image-container">
+                            <img src="assets/images/brain.jpg" alt="TrueSight Mission" class="mission-image">
+                        </div>
+                    </div>
+
+                    <!-- Stats Strip -->
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                                <polyline points="17 6 23 6 23 12"></polyline>
+                            </svg>
+                            <div class="stat-label">90% Accuracy</div>
+                        </div>
+                        <div class="stat-item">
+                            <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                            <div class="stat-label">User Friendly Interface</div>
+                        </div>
+                        <div class="stat-item">
+                            <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="6" y1="3" x2="6" y2="15"></line>
+                                <circle cx="18" cy="6" r="3"></circle>
+                                <circle cx="6" cy="18" r="3"></circle>
+                                <path d="M18 9a9 9 0 0 1-9 9"></path>
+                            </svg>
+                            <div class="stat-label">Hybrid Model</div>
+                        </div>
+                        <div class="stat-item">
+                            <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                            </svg>
+                            <div class="stat-label">Trustworthy</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Workflow Section -->
+            <section class="workflow-section">
+                <div class="section-container">
+                    <div class="section-header centered">
+                        <h2 class="section-title">Operational Workflow</h2>
+                        <p class="section-title"> </p>
+
+                    </div>
+
+                    <div class="workflow-grid">
+                        <div class="workflow-line"></div>
+
+                        <div class="workflow-step">
+                            <div class="step-card">
+                                <div class="step-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                        <polyline points="17 8 12 3 7 8"></polyline>
+                                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                                    </svg>
+                                </div>
+                                <h4 class="step-title">Your Input</h4>
+                            </div>
+                        </div>
+
+                        <div class="workflow-step">
+                            <div class="step-card">
+                                <div class="step-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                                        <circle cx="12" cy="12" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <h4 class="step-title">Face Analysis</h4>
+                            </div>
+                        </div>
+
+                        <div class="workflow-step">
+                            <div class="step-card">
+                                <div class="step-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="3"></circle>
+                                        <path
+                                            d="M12 1v6m0 6v6M5.64 5.64l4.24 4.24m4.24 4.24l4.24 4.24M1 12h6m6 0h6M5.64 18.36l4.24-4.24m4.24-4.24l4.24-4.24">
+                                        </path>
+                                    </svg>
+                                </div>
+                                <h4 class="step-title">Transformer Scan</h4>
+                            </div>
+                        </div>
+
+                        <div class="workflow-step">
+                            <div class="step-card">
+                                <div class="step-icon">
+                                    <svg viewBox="0 0 24 24" stroke="currentColor" fill="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                                        </polygon>
+                                    </svg>
+                                </div>
+                                <h4 class="step-title">Deep Fake Detected</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Media Section -->
+            <section class="media-section">
+                <div class="section-container">
+                    <div class="media-header">
+                        <div>
+                            <h2 class="section-title">Detection Gallery</h2>
+                            <p class="section-description">Visualizing the model's decision-making process.</p>
+                        </div>
+                        <div class="media-tags">
+                            <span class="tag">HEATMAPS</span>
+                            <span class="tag">DEMOS</span>
+                        </div>
+                    </div>
+
+                    <div class="media-grid">
+                        <!-- Card 1 -->
+                        <div class="media-card">
+                            <div class="media-image">
+                                <!-- <div class="media-overlay"></div> -->
+                                <img src="assets/images/AI.jpg" alt="Featured HeatMap"
+                                    style="width: 100%; height: 100%; object-fit: cover;">
+                            </div>
+                            <div class="media-content">
+                                <h3 class="media-title">AI Deepfake Detection </h3>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="media-card">
+                            <div class="media-image">
+                                <!-- <div class="media-overlay"></div> -->
+                                <img src="assets/images/mant faces.jpg" alt="Transformer Analysis"
+                                    style="width: 100%; height: 100%; object-fit: cover;">
+                            </div>
+                            <div class="media-content">
+                                <h3 class="media-title">Transformer Analysis</h3>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="media-card">
+                            <div class="media-image">
+                                <!-- <div class="media-overlay"></div> -->
+                                <img src="assets/images/VQA.jpg" alt="AI Explaining"
+                                    style="width: 100%; height: 100%; object-fit: cover;">
+                            </div>
+                            <div class="media-content">
+                                <h3 class="media-title">AI Explaining</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Architecture Section -->
+            <section class="architecture-section">
+                <div class="circuit-bg"></div>
+                <div class="section-container">
+                    <div class="section-header centered">
+                        <h2 class="section-title">System Architecture</h2>
+                        <p class="section-description">A hybrid neural network combining spatial feature extraction with
+                            temporal sequence modeling.</p>
+                    </div>
+
+                    <div class="architecture-grid">
+                        <!-- Diagram -->
+                        <div class="architecture-diagram">
+                            <div class="diagram-flow">
+                                <!-- Input -->
+                                <div class="flow-row">
+                                    <div class="flow-node input-node">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                            <polyline points="21 15 16 10 5 21"></polyline>
+                                        </svg>
+                                        <span>Input</span>
+                                    </div>
+                                    <div class="flow-arrow"></div>
+                                    <div class="flow-node xception-node">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                                            <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                                            <line x1="6" y1="6" x2="6" y2="18"></line>
+                                            <line x1="18" y1="6" x2="18" y2="18"></line>
+                                        </svg>
+                                        <span>Attention</span>
+                                    </div>
+                                </div>
+
+                                <div class="flow-connector"></div>
+
+                                <!-- Processing -->
+                                <div class="flow-row">
+                                    <div class="flow-node input-node">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                            <polyline points="21 15 16 10 5 21"></polyline>
+                                        </svg>
+                                        <span>Input</span>
+                                    </div>
+                                    <div class="flow-arrow"></div>
+                                    <div class="flow-node vqa-node">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path
+                                                d="M12 2a10 10 0 1 0 10 10 10 10 0 0 0-10-10zm0 16a6 6 0 1 1 6-6 6 6 0 0 1-6 6z">
+                                            </path>
+                                            <path d="M12 8v8"></path>
+                                            <path d="M8 12h8"></path>
+                                        </svg>
+                                        <span>Capsnet</span>
+                                    </div>
+                                </div>
+
+                                <div class="flow-connector"></div>
+
+                                <!-- Output -->
+                                <div class="flow-row">
+                                    <div class="flow-node output-node">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                            <path d="m9 12 2 2 4-4"></path>
+                                        </svg>
+                                        <span>Final Result</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Video Explanation -->
+                        <!-- Architecture Image -->
+                        <div class="mission-image-container">
+                            <img src="assets/images/CNN.jpg" alt="Architecture Deep Dive" class="mission-image">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="footer-container">
+                    <div class="footer-logo">
+                        <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                        <span>TRUE<span class="logo-highlight">SIGHT</span></span>
+                    </div>
+                    <div class="footer-copyright">© 2025 all rights reserved.</div>
+                </div>
+            </footer>
+        </div>
+
+        <!-- Chat Widget -->
+        <div id="chatWidget" class="chat-widget">
+            <!-- Chat Button -->
+            <button id="chatButton" class="chat-button" onclick="toggleChat()">
+                <svg viewBox="0 0 24 24" fill="currentColor" stroke="none">
+                    <polygon
+                        points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+                    </polygon>
+                </svg>
+            </button>
+
+            <!-- Chat Window (Previously nested incorrectly) -->
+
+            <div id="chatWindow" class="chat-window hidden">
+                <div class="chat-header">
+                    <div class="chat-status">
+                        <div class="status-dot"></div>
+                        <span class="chat-title">TrueSight Assistant ✨</span>
+                    </div>
+                    <button class="chat-close" onclick="toggleChat()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+
+                <div id="chatMessages" class="chat-messages">
+                </div>
+
+                <form id="chatForm" class="chat-form" onsubmit="handleChatSubmit(event)">
+                    <input type="text" id="chatInput" class="chat-input" placeholder="Ask about Deepfake tech..."
+                        autocomplete="off" />
+                    <button type="submit" class="chat-submit">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <script src="js/about.js"></script>
+</body>
+
+</html>

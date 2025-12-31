@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrueSight - Deepfake Detection Platform</title>
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-content">
+                <!-- Logo -->
+                <div class="logo" onclick="navigateToPage('landing')">
+                    <div class="logo-icon">
+                        <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                            <circle cx="12" cy="12" r="3"></circle>
+                        </svg>
+                    </div>
+                    <span class="logo-text">TRUE<span class="logo-highlight">SIGHT</span></span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="desktop-menu">
+                    <button class="nav-link" onclick="navigateToPage('landing')" data-page="landing">
+                        Home
+                        <span class="nav-indicator"></span>
+                    </button>
+                    <button class="nav-link" onclick="navigateToPage('details')" data-page="details">
+                        About us
+                        <span class="nav-indicator"></span>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                    <svg class="close-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="mobile-menu hidden">
+            <div class="mobile-menu-content">
+                <button class="mobile-nav-link" onclick="navigateToPage('landing')">Analysis Platform</button>
+                <button class="mobile-nav-link" onclick="navigateToPage('details')">Project Details</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Landing Page -->
+    <div id="landingPage" class="page">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-bg"></div>
+
+            <div class="hero-content">
+                <div class="hero-blob blob-1"></div>
+                <div class="hero-blob blob-2"></div>
+
+
+                <h1 class="hero-title">
+                    <span class="title-main">TRUE</span>
+                    <span class="title-highlight">SIGHT</span>
+                </h1>
+
+                <div class="hero-badge">
+                    <span class="badge-text">Advanced AI Deepfake Detection Platform</span>
+                </div>
+
+
+
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToUpload()">
+                        Start Detection
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="17 8 12 3 7 8"></polyline>
+                            <line x1="12" y1="3" x2="12" y2="15"></line>
+                        </svg>
+                    </button>
+                    <button class="btn btn-secondary" onclick="navigateToPage('details')">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                        </svg>
+                        How it works
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Upload Section -->
+        <section id="uploadSection" class="upload-section">
+            <div class="circuit-bg"></div>
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Deepfake Detecting Engine</h2>
+                    <p class="section-description">Select your input type and leave the rest to us</p>
+                </div>
+
+                <div class="upload-panel">
+                    <!-- Upload State: IDLE -->
+                    <div id="uploadIdle" class="upload-state">
+                        <div class="upload-grid-single"> <!-- Changed class for centering -->
+                            <!-- Image Upload -->
+                            <div class="upload-block">
+                                <div class="upload-box image-box" onclick="handleUpload('image')">
+                                    <div class="upload-box-bg purple-bg"></div>
+                                    <div class="upload-icon-wrapper purple-icon">
+                                        <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="2">
+                                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                            <polyline points="21 15 16 10 5 21"></polyline>
+                                        </svg>
+                                    </div>
+                                    <h3 class="upload-title">Upload Image</h3>
+                                    <p class="upload-format">JPG, PNG, WEBP</p>
+                                    <span class="upload-badge purple-badge">Artifact Scan</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Upload State: ANALYZING -->
+                    <div id="uploadAnalyzing" class="upload-state hidden">
+                        <div class="analyzing-container">
+                            <div class="analyzing-spinner">
+                                <div class="spinner-ring"></div>
+                                <div class="spinner-ring rotating"></div>
+                                <svg class="spinner-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M12 2a10 10 0 1 0 10 10"></path>
+                                </svg>
+                            </div>
+                            <h3 class="analyzing-title">Analyzing Frames...</h3>
+
+                            <!-- Progress Bars Removed -->
+                        </div>
+                    </div>
+
+                    <!-- Upload State: RESULT -->
+                    <div id="uploadResult" class="upload-state hidden">
+                        <div class="result-container">
+                            <!-- Visual -->
+                            <div class="result-visual">
+                                <div class="fake-badge">FAKE DETECTED</div>
+                                <div class="result-image">
+                                    <div class="image-bg"></div>
+                                    <div class="image-placeholder"></div>
+                                    <div class="scan-line"></div>
+                                    <div class="heatmap-overlay"></div>
+                                </div>
+                            </div>
+
+                            <!-- Report -->
+                            <div class="result-report">
+                                <div class="report-header">
+                                    <h3 class="report-title">Analysis Report</h3>
+                                </div>
+
+                                <div class="report-content">
+                                    <div class="confidence-score">
+                                        <div class="score-header">
+                                            <span>Confidence Score</span>
+                                            <span class="score-value">98.4% Fake</span>
+                                        </div>
+                                        <div class="score-bar">
+                                            <div class="score-fill"></div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Vectors Removed -->
+
+                                    <!-- AI Report Removed -->
+                                </div>
+
+                                <button class="btn btn-reset" onclick="resetUpload()">Analyze Another File</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-logo">
+                    <svg class="eye-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                        <circle cx="12" cy="12" r="3"></circle>
+                    </svg>
+                    <span>TRUE<span class="logo-highlight">SIGHT</span></span>
+                </div>
+                <div class="footer-copyright">© 2025 all rights reserved.</div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Chat Window -->
+    <div id="chatWindow" class="chat-window hidden">
+        <div class="chat-header">
+            <div class="chat-status">
+                <div class="status-dot"></div>
+                <span class="chat-title">TrueSight Assistant ✨</span>
+            </div>
+            <button class="chat-close" onclick="toggleChat()">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+
+        <div id="chatMessages" class="chat-messages">
+            <!-- Messages will be inserted here -->
+        </div>
+
+        <form id="chatForm" class="chat-form" onsubmit="handleChatSubmit(event)">
+            <input type="text" id="chatInput" class="chat-input" placeholder="Ask about Deepfake tech..."
+                autocomplete="off" />
+            <button type="submit" class="chat-submit">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+            </button>
+        </form>
+    </div>
+    </div>
+
+    <script src="js/home.js"></script>
+</body>
+
+<!-- Chat Widget -->
+
+
+<script src="js/home.js"></script>
+</body>
+
+</html>

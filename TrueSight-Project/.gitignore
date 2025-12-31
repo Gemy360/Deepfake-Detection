@@ -1,0 +1,48 @@
+# Python
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Data 
+
+data/processed/
+*.csv
+*.zip
+*.tar
+*.gz
+
+# Model Weights
+
+models/*.pth
+models/*.pt
+models/*.onnx
+
+# Logs & Outputs
+
+logs/
+*.log
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+
+.vscode/
+
+# Build / Cache
+
+dist/
+build/
+.cache/

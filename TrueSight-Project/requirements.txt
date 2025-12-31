@@ -1,0 +1,43 @@
+# Deep Learning
+
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Face Detection & Extraction
+
+facenet-pytorch
+mtcnn
+
+# Data Processing & Utilities
+
+numpy
+pandas
+tqdm
+matplotlib
+
+# Explainability & Visualization
+
+grad-cam
+captum
+
+# Backend (API)
+
+fastapi
+uvicorn
+python-multipart
+pydantic
+
+# Notebook Support (Experiments)
+
+jupyter
+ipykernel
+
+#  Performance
+
+GPU-accelerated (if applicable)
+
+
+pip install fastapi uvicorn python-multipart torch torchvision facenet-pytorch numpy opencv-python Pillow pydantic requests
+
+python -m uvicorn web_app.backend.main:app --reload
